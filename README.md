@@ -33,9 +33,4 @@ times before confirming a booking.
 - PowerMD
 - Mermaid
 
-## GitHub Projects
 
-- [https://github.com/users/sodbayarmunkhsaihan-gif/projects/6]
-
-The Kanban board tracks project tasks using three statuses:
-Todo, In progress, and Done.
