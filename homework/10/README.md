@@ -1,0 +1,58 @@
+---
+week: 10
+neptun: KO4NHK
+---
+
+# Homework 10 – Project Presentation
+
+## Project Title
+
+Beauty Salon Booking Website
+
+## Presentation Objective
+
+Present the development of the project from the
+initial problem and user research to the final
+interactive prototype.
+
+## Presentation Structure
+
+1. Project introduction and motivation
+2. Problem definition and target users
+3. User research and key insights
+4. Persona and user journey
+5. Solution selection and design decisions
+6. Information architecture and wireframes
+7. Usability testing and design iterations
+8. Final interactive prototype
+9. Limitations and future improvements
+10. Self-reflection
+
+## Prototype Demonstration
+
+The demonstration focuses on completing a manicure
+appointment booking, from service selection to
+booking confirmation.
+
+## Project Limitations
+
+- Small research sample
+- Limited usability testing
+- Simulated appointment availability
+- Fictional specialist information
+- No real backend or payment system
+
+## Self-Reflection
+
+To be completed based on the final research evidence,
+usability findings, and project outcomes.
+
+## Presentation
+
+Presentation preparation is pending.
+
+## Results
+
+- [https://www.figma.com/proto/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?node-id=8-126&t=rRhDNtDwgVGHjLiU-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A3](FIGMA_PROTOTYPE_LINK)
+- [Figma Design File](FIGMA_LINK)
+- [FigJam Research Board](FIGJAM_LINK)
