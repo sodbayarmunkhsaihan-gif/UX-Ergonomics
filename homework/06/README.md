@@ -47,8 +47,8 @@ stages of the project.
 
 ## Results
 
-[https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?t=hM9qL5lJZiUCqPwP-6] 
-[https://www.figma.com/design/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?m=auto&t=hM9qL5lJZiUCqPwP-6]
+- [https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?t=hM9qL5lJZiUCqPwP-6] 
+- [https://www.figma.com/design/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?m=auto&t=hM9qL5lJZiUCqPwP-6]
 
 <img width="845" height="401" alt="image" src="https://github.com/user-attachments/assets/72db5738-45e4-4640-a177-8e4b542e9cf0" />
 
