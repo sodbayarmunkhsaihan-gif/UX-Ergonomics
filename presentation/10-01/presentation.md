@@ -139,3 +139,139 @@ Unavailable appointments and invalid input are handled
 through dedicated interface states.
 
 ---
+
+<!--@slide Usability and Accessibility-->
+
+# Learning from an Existing Booking Service
+
+### Competitor Analysis – Fresha
+
+Six potential usability and accessibility issues
+were identified through a screenshot-based audit.
+
+| Finding | Improvement Direction |
+| --- | --- |
+| Incomplete service descriptions | Expandable information |
+| Unclear final pricing | Transparent prices |
+| Limited specialist information | Detailed profiles |
+| Unexpected login requirement | Earlier notification |
+| Low-contrast input borders | Stronger contrast |
+| Unclear date availability | Distinct availability states |
+
+### Key Takeaway
+
+Clear information and accessible interface states
+can reduce uncertainty during booking.
+
+---
+
+<!--@slide Mini Design System-->
+
+# Consistent and Accessible Interface
+
+### UI Guideline
+
+- Role-based colors and consistent typography.
+- Inter font with a clear visual hierarchy.
+- Consistent spacing and component styling.
+- Dark green for improved text and button contrast.
+
+### Reusable Components
+
+| Component | Variants |
+| --- | --- |
+| Button | Primary, Secondary, Disabled |
+| Input field | Default, Focus, Filled, Error, Disabled |
+| Time slot | Available, Selected, Unavailable |
+| Specialist card | Reusable profile layout |
+
+### Design Benefits
+
+- Consistency across booking screens.
+- Easier recognition of interface states.
+- Reusable components for future development.
+
+---
+
+<!--@slide Mini Design System-->
+
+# Consistent and Accessible Interface
+
+### UI Guideline
+
+- Role-based colors and consistent typography.
+- Inter font with a clear visual hierarchy.
+- Consistent spacing and component styling.
+- Dark green for improved text and button contrast.
+
+### Reusable Components
+
+| Component | Variants |
+| --- | --- |
+| Button | Primary, Secondary, Disabled |
+| Input field | Default, Focus, Filled, Error, Disabled |
+| Time slot | Available, Selected, Unavailable |
+| Specialist card | Reusable profile layout |
+
+### Design Benefits
+
+- Consistency across booking screens.
+- Easier recognition of interface states.
+- Reusable components for future development.
+
+---
+
+<!--@slide Final Prototype-->
+
+# Interactive Booking Prototype
+
+### Demonstration Scenario
+
+A customer wants to book a manicure appointment
+with a suitable specialist at a convenient time.
+
+### Main Functions
+
+- Compare services, prices and specialists.
+- Select an available appointment.
+- Enter contact information and review booking details.
+- Complete the booking and receive confirmation.
+
+### Success Criterion
+
+The user reaches the confirmation screen
+without assistance.
+
+### Live Demonstration
+
+[https://www.figma.com/proto/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?t=RPo1yX3yAxKMUYgv-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=4-3&starting-point-node-id=4%3A3](FIGMA_PROTOTYPE_LINK)
+
+---
+
+<!--@slide Takeaway-->
+
+# Reflection and Future Development
+
+### Current Limitations
+
+- Small research sample of seven respondents.
+- Limited usability testing and no completed retest.
+- Simulated appointment availability and form validation.
+- No real backend or payment integration.
+
+### Self-Reflection
+
+- The questionnaire provides initial evidence of user needs.
+- Competitor analysis identifies improvement opportunities.
+- Further testing is necessary to validate design decisions.
+
+### Next Steps
+
+- Conduct additional usability and accessibility tests.
+- Measure task completion against the success criterion.
+- Refine the interface based on observed user behavior.
+
+### Final Takeaway
+
+Good booking design reduces uncertainty and helps
+customers make confident decisions.
