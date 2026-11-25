@@ -49,7 +49,10 @@ usability findings, and project outcomes.
 
 ## Presentation
 
-Presentation preparation is pending.
+The final project presentation
+
+- [presentation/10-01/presentation.md]
+- [presentation/10-01/README.md]
 
 ## Results
 
