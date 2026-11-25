@@ -91,7 +91,7 @@ flowchart LR
 
 **Success criterion:** Complete booking without assistance.
 
-[Open Figma Prototype](FIGMA_PROTOTYPE_LINK)
+[https://www.figma.com/proto/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?t=RPo1yX3yAxKMUYgv-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=4-3&starting-point-node-id=4%3A3](FIGMA_PROTOTYPE_LINK)
 
 ---
 
