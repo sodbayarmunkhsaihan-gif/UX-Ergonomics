@@ -39,5 +39,5 @@ journey, including pain points and improvement opportunities.
 
 ## Results
 
-[https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?t=hM9qL5lJZiUCqPwP-6]
-[https://docs.google.com/forms/d/e/1FAIpQLSc9ckaudN2bTgOfyn6DZeLfT_HzMVuUh_7pXKjOUEdiMBWmXQ/viewform]
+[User Research](https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?node-id=3-1380&t=P8jwej6JBQt32BxV-4)
+[Google Form](https://docs.google.com/forms/d/e/1FAIpQLSc9ckaudN2bTgOfyn6DZeLfT_HzMVuUh_7pXKjOUEdiMBWmXQ/viewform)
