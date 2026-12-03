@@ -33,4 +33,4 @@ The board includes:
 
 ## Results
 
-[https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?t=hM9qL5lJZiUCqPwP-6]
+[Project Idea](https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?node-id=1-1227&t=P8jwej6JBQt32BxV-4)
