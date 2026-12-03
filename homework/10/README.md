@@ -56,6 +56,6 @@ The final project presentation
 
 ## Results
 
-- [https://www.figma.com/proto/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?node-id=8-126&t=rRhDNtDwgVGHjLiU-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A3](FIGMA_PROTOTYPE_LINK)
-- [https://www.figma.com/design/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?node-id=27-6](FIGMA_LINK)
-- [https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?t=hM9qL5lJZiUCqPwP-6](FIGJAM_LINK)
+- [Prototype Link](https://www.figma.com/proto/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?node-id=4-3&t=rRhDNtDwgVGHjLiU-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A3)
+- [Figma Link](https://www.figma.com/design/mPJRpHfxMoY9xdExhDQksj/Beauty-Salon-Booking?node-id=0-1)
+- [Figjam Link](https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?node-id=37-447&t=P8jwej6JBQt32BxV-4)
