@@ -56,4 +56,4 @@ and empty states will be represented in the wireframes.
 
 ## Results
 
-[https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?t=hM9qL5lJZiUCqPwP-6]
+[Figma User Flow](https://www.figma.com/board/fELTarcS3KVctJc3teo5Xs/Beauty-Salon-Booking?node-id=14-169&t=P8jwej6JBQt32BxV-4)
